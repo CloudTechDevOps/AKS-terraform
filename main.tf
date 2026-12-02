@@ -12,13 +12,13 @@ terraform {
 provider "azurerm" {
   features {}
 
-  subscription_id = "9734ed68-621d-47ed-babd-269110dbacb1"
+  subscription_id = "80ea84e8-afce-4851-928a-9e2219724c69"
   resource_provider_registrations = "none"
 }
 
 # Existing Resource Group
 data "azurerm_resource_group" "aks_rg" {
-  name = "1-5e85855c-playground-sandbox"
+  name = "1-88d7f778-playground-sandbox"
 }
 
 # Virtual Network
