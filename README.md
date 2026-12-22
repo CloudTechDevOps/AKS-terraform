@@ -26,7 +26,7 @@ az login --use-device-code
 # Get AKS credentials
 ```
 az aks get-credentials \
-  --resource-group aks-rg \
+  --resource-group <resource groupname> \
   --name demo-aks
 ```
 # Verify nodes
